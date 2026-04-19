@@ -1,0 +1,9 @@
+U005|Chess Club,Debate Team
+U006|Football,Photography
+U007|Robotics Club,Science Fair,Coding Club
+U008|Chess Club,Debate Team,Basketball Club,basketball Club
+U009|Football,Photography
+U010|Robotics Club,Science Fair,Coding Club
+U011|Sports Club,Math Club,Computer Club
+U012|Football,Photography
+U013|Robotics Club,Science Fair,Coding Club

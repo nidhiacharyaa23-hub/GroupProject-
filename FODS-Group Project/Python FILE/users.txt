@@ -1,0 +1,13 @@
+U001|adminuser|Admin Manager|admin|admin@system.com|9811111111
+U002|john123|John Sharma|student|john@student.edu|9822222222
+U003|emma456|Emma Watson|student|emma@student.edu|9833333333
+U004|liam789|Liam Brown|student|liam@student.edu|9844444444
+U005|alice01|Alice Johnson|student|alice@school.edu|9800000001
+U006|bob02|Bob Smith|student|bob@school.edu|9800000002
+U007|carol03|Carol Davis|student|carol@school.edu|9800000003
+U008|bishakha01|bishakha01|student|bishakha@school.com|9800000004
+U009|Nidhi02|Nidhi Acharya|student|nidhi@school.edu|9800000002
+U010|Atna03|Atna Senchuri Rai|student|atna@school.edu|9800000003
+U011|eli03|Priya|student|pri@123.com|9800000005
+U012|nidhi02|Nidhi Acharya|student|nidhi@school.edu|9800000002
+U013|atna03|Atna Senchuri Rai|student|atna@school.edu|9800000003
